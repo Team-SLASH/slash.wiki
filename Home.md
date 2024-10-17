@@ -33,5 +33,5 @@ vsCode -> Prettier,ESLint 설정 적용, Tab size -> 2
 
 > 자유롭게 해당 요청에 맞게 작성해주시면됩니다. 템플릿을 통해 작성합니다.
 > 각각의 기능별로 대문자로 수정해서 작성해주시면 감사하겠습니다.
-> ex) [Feature], [Chore], [Refactor]
+> ex) [Feat], [Chore], [Refactor]
 
